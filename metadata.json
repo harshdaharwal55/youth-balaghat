@@ -1,0 +1,6 @@
+{
+  "name": "Youth Balaghat",
+  "description": "The official website of Youth Balaghat, a youth-led social movement dedicated to community building, social service, and youth empowerment in the Balaghat region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
